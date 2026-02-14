@@ -1,4 +1,4 @@
-## Output
+# Output
 User: Ikrom Yusupov
 Username: ikromyusupov
 Honor: 1710
